@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лунные Лесбиянки | Наше Сообщество</title>
+    <style>
+        /* Базовые космические стили */
+        body {
+            background-color: #0d0b18;
+            color: #e0dbec;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(180deg, #16122b 0%, #0d0b18 100%);
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 1px solid #3d2f5f;
+        }
+
+        header h1 {
+            color: #ba9ffb;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(186, 159, 251, 0.5);
+        }
+
+        header p {
+            font-style: italic;
+            color: #9a8cb9;
+            font-size: 1.1rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .biography-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .profile-card {
+            background-color: #16122b;
+            border: 1px solid #2b2244;
+            border-radius: 12px;
+            padding: 30px;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px);
+            border-color: #ba9ffb;
+        }
+
+        .profile-avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #ba9ffb, #3d2f5f);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            flex-shrink: 0;
+            box-shadow: 0 0 15px rgba(186, 159, 251, 0.3);
+        }
+
+        .profile-info h2 {
+            color: #ffffff;
+            margin-top: 0;
+            margin-bottom: 5px;
+            font-size: 1.8rem;
+        }
+
+        .profile-status {
+            color: #ba9ffb;
+            font-size: 0.9rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .profile-bio {
+            color: #c3bcda;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #5c5375;
+            font-size: 0.9rem;
+            border-top: 1px solid #16122b;
+            margin-top: 60px;
+        }
+
+        /* Стили для пасхалки (сапога) */
+        .easter-egg-btn {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            opacity: 0.3;
+            transition: opacity 0.3s, transform 0.3s;
+            margin-top: 10px;
+        }
+
+        .easter-egg-btn:hover {
+            opacity: 1;
+            transform: scale(1.2);
+        }
+
+        /* Модальное окно (секретная биография) */
+        .modal-overlay {
+            display: none; /* Скрыто по умолчанию */
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(13, 11, 24, 0.85);
+            backdrop-filter: blur(8px);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background-color: #1c1735;
+            border: 2px solid #ba9ffb;
+            border-radius: 16px;
+            padding: 40px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 0 30px rgba(186, 159, 251, 0.4);
+            animation: fadeIn 0.4s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 1.8rem;
+            color: #9a8cb9;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .close-modal:hover {
+            color: #ba9ffb;
+        }
+
+        @media (max-width: 768px) {
+            .profile-card {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header>
+        <h1>Лунные Лесбиянки</h1>
+        <p>Главные геи кракова тупа солничнеие дети</p>
+    </header>
+
+    <!-- Основной контент (4 главных человека) -->
+    <div class="container">
+        <div class="biography-grid">
+
+            <!-- 1. Черешня -->
+            <div class="profile-card">
+                <div class="profile-avatar">🍒</div>
+                <div class="profile-info">
+                    <h2>Черешня</h2>
+                    <div class="profile-status">Главный ГЕЙ єтого джим</div>
+                    <p class="profile-bio"> 
+                        Чрешня, у нее есть сладкая мошка, так-же место для ночевок ну тупа вумєнша влвшница тупа бралвстарсер с опитомм
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2. Насстяп -->
+            <div class="profile-card">
+                <div class="profile-avatar">💫</div>
+                <div class="profile-info">
+                    <h2>Насстяп</h2>
+                    <div class="profile-status">Мама мисс спокойстиве</div>
+                    <p class="profile-bio">
+                        Натся єто настя, мисс спокойстиве ну тупа да она крутая да
+                    </p>
+                </div>
+            </div>
+
+            <!-- 3. Норишка -->
+            <div class="profile-card">
+                <div class="profile-avatar">🌌</div>
+                <div class="profile-info">
+                    <h2>Норишка</h2>
+                    <div class="profile-status">Какая-то влвшница, хз кто єто</div>
+                    <p class="profile-bio">
+                        Крутая тупа да что еще сказать, есть крутой кролик которий хотел откусить мне пальцип
+                    </p>
+                </div>
+            </div>
+
+            <!-- 4. Киприотик -->
+            <div class="profile-card">
+                <div class="profile-avatar">🔮</div>
+                <div class="profile-info">
+                    <h2>Киприотик</h2>
+                    <div class="profile-status">Пидарас</div>
+                    <p class="profile-bio">
+                        НУ пидарас пидарасом. ничего особеного
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Подвал сайта с секретной пасхалкой -->
+    <footer>
+        <p>© 2026 Лунные Лесбиянки. Соткано из звездного света.</p>
+        <!-- Секретный сапог. Он полупрозрачный, чтобы его нашли только внимательные! -->
+        <button class="easter-egg-btn" onclick="openSecretModal()" title="Что это тут у нас?">👢</button>
+    </footer>
+
+    <!-- Всплывающее окно (Пасхалка для Маши-сапога) -->
+    <div class="modal-overlay" id="secretModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeSecretModal()">&times;</span>
+            <div style="font-size: 4rem; margin-bottom: 15px;">👢✨</div>
+            <h2 style="color: #ba9ffb; margin-bottom: 5px;">Маша-сапог</h2>
+            <div class="profile-status" style="margin-bottom: 20px;">Секретный босс єтого данджен</div>
+            <p style="color: #c3bcda; text-align: justify; line-height: 1.6;">
+                Ты нашел секретную пасхалку! Здесь открывается тайная биография Маши-сапога. Они с полиной как=то летом, года два назад, пошли в парк лотников, назвав єто путишествием на остров пися. там бил батут какой=то и возле него лежала пластиковая картошка. они ее пинали ногами, а потом закинули в єтот батут, и пол дороги куда-то там ржали с єтого
+            </p>
+        </div>
+    </div>
+
+    <!-- Скрипт для работы пасхалки -->
+    <script>
+        function openSecretModal() {
+            document.getElementById('secretModal').style.display = 'flex';
+        }
+
+        function closeSecretModal() {
+            document.getElementById('secretModal').style.display = 'none';
+        }
+
+        // Закрытие окна, если кликнуть мимо него
+        window.onclick = function(event) {
+            const modal = document.getElementById('secretModal');
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        }
+    </script>
+
+</body>
+</html>
